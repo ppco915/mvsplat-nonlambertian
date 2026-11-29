@@ -1,0 +1,29 @@
+# Data, weights and run records (about 116 GB in total). The README says how to obtain them.
+/datasets/
+/checkpoints/
+/downloads/
+/logs/
+
+# Run outputs (about 6 GB) stay local, except the small summary tables that the reports cite.
+/outputs/*
+!/outputs/nl_methods/
+/outputs/nl_methods/*
+!/outputs/nl_methods/*/
+/outputs/nl_methods/*/*
+!/outputs/nl_methods/*/summary*.txt
+!/outputs/nl_methods/*/teacher_bands.txt
+
+# Presentation material (slides, scripts) is kept outside the repository.
+/*.pptx
+/*.pdf
+/image.png
+/notes/*presentation_script*.md
+/notes/*.zip
+
+# Python, editors, files that Windows adds when a download is copied into WSL
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+.idea/
+*:Zone.Identifier
